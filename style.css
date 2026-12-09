@@ -1,0 +1,276 @@
+body {
+    font-family: 'Arial Narrow',  Arial, Helvetica, sans-serif;
+    padding: 0;
+    margin: 0;
+    height: 100%;
+}
+
+h1, h2, h3 {
+    text-align: center;
+    color: #6f4d43;
+}
+
+p {
+    line-height: 1.5;
+    padding: 10px;
+    font-size:small;
+}
+
+table {
+    width: 100%;
+    border: 1px solid #e0e0e0;
+    border-spacing: 0px;
+}
+
+td {
+    padding: 10px;
+    border: 1px solid #e0e0e0;
+}
+
+.table-header {
+    background: #f1f1f1;
+}
+
+#menu {
+    list-style-type: none;
+    background: #4b3832;
+    margin: 0px;
+    padding: 25px 0;
+}
+
+#menu li {
+    display: inline-block;
+}
+
+#menu li a {
+    padding: 14px 16px;
+    text-decoration: none;
+    color: #bbaaa1;
+}
+
+#presentation {
+    background-image: url(../images/index-header-bg.jpg);
+}
+
+#presentation p {
+    padding: 200px 0;
+    margin: 0px;
+    text-align: center;
+    color: #fff7ce;
+    line-height: 2;
+    font-size: 600%;
+    font-family: fantasy;
+}
+
+footer {
+    padding: 25px 0px;
+    background: #4b3832;
+    color: #827164;
+    text-align: center;
+}
+
+.bg-blue {
+    padding: 50px;
+    background: #8a674d;
+}
+
+.white-wrapper {
+  padding: 20px;
+  border: 1px solid black;
+  width: 70%;
+  margin: 0 auto;
+  background: white;
+  min-height: 100%;
+  /*min-height: calc(100vh - 160px);*/
+  min-height: 200px;
+}
+
+
+.row .col-sm{
+    padding: 0px;
+}
+
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+textarea {
+    font-family: 'Arial Narrow', Arial, Helvetica, sans-serif;
+    font-size: small;
+    padding: 10px;
+    border: 1px solid #e0e0e0;
+    resize: vertical;
+    width: 100%;
+    max-width: 300px;
+    box-sizing: border-box;
+    margin-bottom: 15px;
+}
+
+form button {
+    font-family: 'Arial Narrow', Arial, Helvetica, sans-serif;
+    padding: 10px 100px;
+    margin: 5px;
+    background: #4b3832;
+    color: #bbaaa1;
+    border: none;
+    cursor: pointer;
+    width: 100%;
+    max-width: 600px;
+}
+
+
+
+/* ==== Страница авторизации ==== */
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;                      /* единый отступ между элементами вместо <br> */
+}
+
+form label {
+    font-size:medium;
+    color: #6f4d43;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+form input[type="text"],
+form input[type="password"] {
+    font-family: 'Arial Narrow', Arial, Helvetica, sans-serif;
+    font-size: small;
+    padding: 10px;
+    border: 1px solid #e0e0e0;
+    width: 100%;
+    max-width: 300px;
+    box-sizing: border-box;
+}
+
+
+
+form input[type="checkbox"] {
+    accent-color: #4b3832;          /* галочка в цвет сайта */
+}
+
+form input[type="submit"], input[type="button"], input[type="reset"] {
+    font-family: 'Arial Narrow', Arial, Helvetica, sans-serif;
+    padding: 10px 120px;
+    background: #4b3832;
+    color: #bbaaa1;
+    border: none;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+
+form textarea {
+    font-family: 'Arial Narrow', Arial, Helvetica, sans-serif;
+    font-size: small;
+    padding: 10px;
+    border: 1px solid #e0e0e0;
+    resize: vertical;
+    width: 100%;
+    max-width: 300px;
+    box-sizing: border-box;
+}
+
+form a {
+    color: #8a674d;
+}
+
+/* Адаптивность для телефонов*/
+@media (max-width: 700px) {
+    #menu {
+         padding: 10px 0;
+    }
+    #menu li {
+        display: block;          /* каждый пункт на своей строке */
+        text-align: center;
+    }
+
+    #menu li a {
+        display: block;
+        padding: 14px 16px;
+    }   
+
+    #presentation p {
+        padding: 100px 10px;     /* было 200px 0 — на телефоне слишком высоко */
+        font-size: 200%;         /* было 600% — не влезает в ширину экрана */
+    }
+
+    /* --- Блоки и контейнеры: без боковых отступов, во всю ширину --- */
+    .bg-blue {
+        padding: 15px;
+    }
+
+    .white-wrapper {
+        width: 90%;              /* было 70% — на узком экране тесно */
+        padding: 15px;
+        min-height: auto;
+    }
+
+     /* --- Таблицы: горизонтальная прокрутка вместо сжатия --- */
+    table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    td {
+        padding: 6px;
+    }
+
+    /* --- Формы и кнопки --- */
+    form button,
+    form input[type="submit"],
+    form input[type="button"] {
+        padding: 12px 20px;      /* было 100–120px по бокам — не нужно на телефоне */
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    textarea,
+    form input[type="text"],
+    form input[type="password"],
+    form textarea {
+        max-width: 100%;         /* поля растягиваются на ширину контейнера */
+    }
+}
+
+/*наведение курсора*/
+input [type="submit"]:hover{
+    background: #6f4d43;   
+}
+
+input[type="button"]:hover{
+    background: #6f4d43;   
+}
+
+input[type="reset"]:hover{
+    background: #6f4d43;   
+}
+
+a :visited {
+    color: #5e0505;
+}
+
+
+/*нажатие на элемент*/
+input[type="button"]:active{
+    background: #0b0401;   
+}
+
+
+/*при наведение фокуса в инпуты (в поля ввода данных)*/
+
+form input[type="text"]:focus,
+form input[type="password"]:focus,
+textarea:focus{
+    outline: none;
+    border-color: #8a674d;
+}
