@@ -111,6 +111,7 @@ textarea {
 }
 
 
+
 /* ==== Страница авторизации ==== */
 
 form {
@@ -146,13 +147,14 @@ form input[type="checkbox"] {
 
 form input[type="submit"], input[type="button"], input[type="reset"] {
     font-family: 'Arial Narrow', Arial, Helvetica, sans-serif;
-    padding: 10px 120px;
+    padding: 10px;
     background: #4b3832;
     color: #bbaaa1;
     border: none;
     cursor: pointer;
-    width:100%;
+    width: 100%;
     max-width: 300px;
+    box-sizing: border-box;   /* паддинг внутри ширины, а не поверх */
     margin-top: 10px;
 }
 
@@ -217,7 +219,8 @@ form a {
     /* --- Формы и кнопки --- */
     form button,
     form input[type="submit"],
-    form input[type="button"] {
+    form input[type="button"],
+    form input[type="reset"]  {
         padding: 12px 20px;      /* было 100–120px по бокам — не нужно на телефоне */
         width: 100%;
         box-sizing: border-box;
