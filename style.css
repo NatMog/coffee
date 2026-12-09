@@ -110,19 +110,6 @@ textarea {
     margin-bottom: 15px;
 }
 
-form button {
-    font-family: 'Arial Narrow', Arial, Helvetica, sans-serif;
-    padding: 10px 100px;
-    margin: 5px;
-    background: #4b3832;
-    color: #bbaaa1;
-    border: none;
-    cursor: pointer;
-    width: 100%;
-    max-width: 600px;
-}
-
-
 
 /* ==== Страница авторизации ==== */
 
@@ -164,6 +151,8 @@ form input[type="submit"], input[type="button"], input[type="reset"] {
     color: #bbaaa1;
     border: none;
     cursor: pointer;
+    width:100%;
+    max-width: 300px;
     margin-top: 10px;
 }
 
